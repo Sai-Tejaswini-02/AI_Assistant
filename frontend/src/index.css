@@ -1,0 +1,25 @@
+/* index.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+
+  background: radial-gradient(circle at 20% 20%, #1e1b4b, transparent 40%),
+              radial-gradient(circle at 80% 80%, #0ea5e9, transparent 40%),
+              #0f172a;
+
+  animation: bgPulse 8s ease-in-out infinite alternate;
+}
+
+@keyframes bgPulse {
+  from { filter: hue-rotate(0deg); }
+  to { filter: hue-rotate(20deg); }
+}
